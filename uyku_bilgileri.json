@@ -1,0 +1,306 @@
+[
+  {
+    "id": "S01",
+    "author": "Klang et al.",
+    "citation": "Klang vd. (2026)",
+    "year": 2026,
+    "title": "Orchestrated multi-agents sustain accuracy under clinical-scale workloads compared to a single agent",
+    "pmid": "42527531",
+    "doi": "10.1038/s44401-026-00077-0",
+    "tags": [
+      "ajan",
+      "çok ajanlı sistem",
+      "orkestrasyon",
+      "sağlıkta yapay zeka"
+    ],
+    "source": "https://doi.org/10.1038/s44401-026-00077-0",
+    "text": "Klang vd. (2026) çalışmalarında, klinik ölçekte artan ve farklı türde görevler içeren iş yüklerinde tek ajanlı ve çok ajanlı LLM mimarilerinin performansını karşılaştırmıştır. Tek ajanlı düzende bütün görevler aynı ajan tarafından yürütülürken, çok ajanlı düzende bir düzenleyici her görevi ilgili çalışan ajana atamıştır. Bilgi getirme, metinden bilgi çıkarımı ve ilaç dozu hesaplama görevleri, 5 ile 80 görev arasında değişen gruplar halinde uygulanmıştır. Değerlendirmede doğruluk, token tüketimi ve yanıt gecikmesi dikkate alınmıştır. Beş görevlik grupta çok ajanlı düzenin doğruluğu %90,6, tek ajanlı düzenin doğruluğu %73,1 bulunmuştur. Seksen görevde bu değerler sırasıyla %65,3 ve %16,6’ya düşmüştür. Çok ajanlı çalıştırmalarda token kullanımı bazı karşılaştırmalarda 65 kata kadar daha düşük olmuş ve gecikmedeki büyüme sınırlandırılmıştır. Bulgular, görevlerin ayrıştırılmasının yoğun iş yüklerinde doğruluk ve verimliliği koruyabildiğini göstermektedir. Bununla birlikte sonuçlar incelenen modeller ve görevler için geçerlidir; bütün sağlık uygulamalarında aynı kazancın sağlanacağı anlamına gelmemektedir (Klang vd., 2026).",
+    "source_pdf": "Literatür Taraması/Orchestrated multi agents sustain accuracy under clinical-scale workloads compared to a single agent.pdf"
+  },
+  {
+    "id": "S02",
+    "author": "Liu & Liu",
+    "citation": "Liu ve Liu (2026)",
+    "year": 2026,
+    "title": "Assessing the Feasibility, Usability, Acceptability, and Efficacy of an AI Chatbot for Sleep Promotion: Quasi-Experimental Study",
+    "pmid": "41632970",
+    "doi": "10.2196/84023",
+    "tags": [
+      "uyku sohbet botu",
+      "uyku desteği",
+      "dijital sağlık",
+      "uyku hijyeni"
+    ],
+    "source": "https://doi.org/10.2196/84023",
+    "text": "Liu ve Liu (2026) çalışmalarında, LLM tabanlı bir uyku sohbet botunun uygulanabilirliğini, kullanılabilirliğini, kabul edilebilirliğini ve uyku göstergeleri üzerindeki ön sonuçlarını incelemiştir. ABD’de kötü uyku bildiren 18-75 yaş aralığındaki yetişkinlerle, kontrol grubu bulunmayan iki haftalık yarı deneysel bir araştırma yürütülmüştür. Mesajlaşma uygulamasına entegre edilen bot, önceki konuşmaları dikkate alarak kişiye uyarlanmış uyku desteği sağlamıştır. Başlangıçta 107 kişi kaydolmuş, 88 kişi bot kaydını tamamlamış, 65 kişi etkileşim başlatmış ve 44 kişi müdahaleyi bitirmiştir. Son analiz 42 yetişkin üzerinden yapılmıştır. Kullanılabilirlik puanı 100 üzerinden 85,2, memnuniyet puanı 32 üzerinden 27,3 bulunmuştur. Müdahale sonrasında öz bildirime dayalı toplam uyku süresinde 1,4 saat artış, uykuya dalma süresinde 30,9 dakika azalma ve uyku verimliliğinde 7,8 yüzde puanlık artış bildirilmiştir. Ancak kontrol grubunun yokluğu, katılımcı kaybı ve öz bildirim ölçümleri nedeniyle bu değişimlerin doğrudan bottan kaynaklandığı söylenememektedir. Yazarlar, objektif uyku ölçümleri ve randomize kontrollü çalışmalarla doğrulama yapılmasını önermiştir (Liu ve Liu, 2026).",
+    "source_pdf": "Literatür Taraması/Assessing the Feasibility, Usability, Acceptability, and Efficacy of an AI Chatbot for Sleep Promotion_ Quasi-Experimental Study.pdf",
+    "bulgular": {
+      "bot": "Sohbet botları uykuya destek olabilir, ancak tek başına etkili oldukları kesinleşmiş değil. İki haftalık çalışmanın son analizindeki 42 yetişkin, toplam uyku sürelerinin ortalama 1,4 saat arttığını ve uykuya dalma sürelerinin 30,9 dakika kısaldığını bildirdi. Kontrol grubu olmadığı için bu değişimlerin ne kadarının bottan kaynaklandığı bilinmiyor."
+    }
+  },
+  {
+    "id": "S03",
+    "author": "Amugongo et al.",
+    "citation": "Amugongo vd. (2025)",
+    "year": 2025,
+    "title": "Retrieval augmented generation for large language models in healthcare: A systematic review",
+    "pmid": "40498738",
+    "doi": "10.1371/journal.pdig.0000877",
+    "tags": [
+      "RAG",
+      "sağlık",
+      "büyük dil modeli",
+      "kaynaklı yanıt"
+    ],
+    "source": "https://doi.org/10.1371/journal.pdig.0000877",
+    "text": "Amugongo vd. (2025) çalışmalarında, sağlık alanındaki LLM uygulamalarında RAG kullanımını sistematik olarak incelemiş; veri kaynaklarını, teknik yaklaşımları ve değerlendirme sorunlarını birlikte ele almıştır. İnceleme, ilgili bilgilerin dış kaynaklardan getirilmesi, getirilen bağlamın modele sunulması ve bu bağlama dayalı yanıt üretilmesi aşamalarına odaklanmıştır. Naive RAG, Advanced RAG ve Modular RAG yaklaşımları karşılaştırmalı biçimde değerlendirilmiş; uygulamalarda kullanılan modellerin ve veri kümelerinin özellikleri sentezlenmiştir. İncelenen veri kümelerinin %78,9’unun İngilizce, %21,1’inin Çince olduğu; GPT-3.5 ve GPT-4 gibi kapalı modellerin yaygın kullanıldığı bildirilmiştir. Bu dağılım, farklı dillerde geliştirilecek sistemlerin ayrıca değerlendirilmesi gerektiğine işaret etmektedir. Derlemede standart değerlendirme çerçevelerinin yetersizliği ve çalışmaların çoğunda etik konuların yeterince ele alınmaması önemli eksiklikler olarak belirlenmiştir. RAG, yanıtları dış bilgiye dayandırmak için yararlı bir yaklaşım olarak sunulmakla birlikte, tek başına hatasızlık veya klinik güvenilirlik garantisi olarak değerlendirilmemiştir. Çalışma, teknik tasarımın yanında kaynak niteliği, değerlendirme ve sorumlu kullanımın da dikkate alınmasını vurgulamaktadır (Amugongo vd., 2025).",
+    "source_pdf": "Literatür Taraması/Retrieval augmented generation for large language models in healthcare_ A systematic review.pdf"
+  },
+  {
+    "id": "S04",
+    "author": "Liu et al.",
+    "citation": "Liu vd. (2025)",
+    "year": 2025,
+    "title": "Improving large language model applications in biomedicine with retrieval-augmented generation: A systematic review, meta-analysis, and clinical development guidelines",
+    "pmid": "39812777",
+    "doi": "10.1093/jamia/ocaf008",
+    "tags": [
+      "RAG",
+      "biyomedikal",
+      "kanıta dayalı yanıt",
+      "değerlendirme"
+    ],
+    "source": "https://doi.org/10.1093/jamia/ocaf008",
+    "text": "Liu vd. (2025) çalışmalarında, biyomedikal görevlerde RAG eklenmesinin LLM performansına etkisini sistematik derleme ve meta-analiz yoluyla değerlendirmiştir. PubMed, Embase ve PsycINFO veri tabanlarında 2023 ve 2024 yıllarında yayımlanan çalışmalar taranmış; temel LLM ile RAG destekli sürümü karşılaştıran araştırmalar seçilmiştir. Belirlenen 335 kayıt arasından 20 çalışma derlemeye alınmıştır. Çalışmalardaki klinik görevler, kullanılan modeller, bilgi kaynakları, bilgi getirme stratejileri ve değerlendirme yöntemleri incelenmiştir. Nicel sentezde rastgele etkiler modeli kullanılmış ve etki büyüklüğü odds oranıyla ifade edilmiştir. Birleştirilmiş odds oranı 1,35, %95 güven aralığı 1,19-1,53 ve anlamlılık değeri P=0,001 olarak bildirilmiştir. Bu sonuç RAG lehine bir performans farkını desteklemekle birlikte, doğrulukta doğrudan %35 artış şeklinde yorumlanmamalıdır. Yazarlar bulgulardan hareketle klinik RAG uygulamalarının geliştirilmesine ilişkin ilkeler önermiştir. RAG ile ajanların birlikte kullanılması, bilginin modele daha derin entegrasyonu ve elektronik sağlık kayıtlarıyla bağlantı kurulması gelecek araştırma yönleri arasında gösterilmiştir (Liu vd., 2025).",
+    "source_pdf": "Literatür Taraması/Improving large language model applications in biomedicine with retrieval-augmented generation_ a systematic review, meta-analysis, and clinical development guidelines.PDF"
+  },
+  {
+    "id": "S05",
+    "author": "Chen et al.",
+    "citation": "Chen vd. (2025)",
+    "year": 2025,
+    "title": "Enhancing diagnostic capability with multi-agents conversational large language models",
+    "pmid": "40082662",
+    "doi": "10.1038/s41746-025-01550-0",
+    "tags": [
+      "çok ajanlı sistem",
+      "büyük dil modeli",
+      "sağlıkta yapay zeka"
+    ],
+    "source": "https://doi.org/10.1038/s41746-025-01550-0",
+    "text": "Chen vd. (2025) çalışmalarında, klinik çok disiplinli ekip görüşmelerinden esinlenen Multi-Agent Conversation adlı çok ajanlı konuşma çerçevesini geliştirmiştir. Amaç, LLM’lerin karmaşık tıbbi vakalarda bilgi kullanma ve akıl yürütme yeteneklerini iyileştirmektir. Araştırmada 302 nadir hastalık vakası kullanılmış; GPT-3.5, GPT-4 ve çok ajanlı yaklaşımın ilk görüşme ile takip görüşmesi senaryolarındaki performansı karşılaştırılmıştır. Ajan sayısı ve temel model seçimi ayrıca incelenmiş, tekrarlı çalıştırmalarla sonuçların tutarlılığı değerlendirilmiştir. Çok ajanlı yaklaşım, tanı doğruluğu ve önerilen incelemeler bakımından tek modellere göre daha başarılı bulunmuştur. İncelenen yapılandırmalar içinde GPT-4 tabanlı dört hekim ajanı ile bir denetleyici ajandan oluşan düzen en iyi performansı sağlamıştır. Çerçeve, Chain of Thought, Self-Refine ve Self-Consistency gibi yaklaşımlarla da karşılaştırılmış; daha yüksek performansla birlikte daha fazla çıktı tokenı kullanıldığı bildirilmiştir. Bulgular, rol paylaşımı ve karşılıklı tartışmanın potansiyelini göstermektedir. Bununla birlikte nadir hastalık vakalarındaki sonuçlar, uyku bilgilendirme sistemi için doğrudan bir başarı oranı veya gerçek klinik etkililik kanıtı olarak kullanılamaz (Chen vd., 2025).",
+    "source_pdf": "Literatür Taraması/Enhancing diagnostic capability with multi-agents conversational large language models.pdf"
+  },
+  {
+    "id": "S06",
+    "author": "Ke et al.",
+    "citation": "Ke vd. (2024)",
+    "year": 2024,
+    "title": "Mitigating Cognitive Biases in Clinical Decision-Making Through Multi-Agent Conversations Using Large Language Models: Simulation Study",
+    "pmid": "39561363",
+    "doi": "10.2196/59439",
+    "tags": [
+      "ajan",
+      "çok ajanlı konuşma",
+      "karar desteği",
+      "simülasyon"
+    ],
+    "source": "https://doi.org/10.2196/59439",
+    "text": "Ke vd. (2024) çalışmalarında, bilişsel yanlılıkların yanlış tanıya yol açtığı senaryolarda çok ajanlı LLM görüşmelerinin hatalı başlangıç değerlendirmelerini düzeltme potansiyelini araştırmıştır. Literatürden seçilen yayımlanmış ve yayımlanmamış 16 vaka raporu üzerinde GPT-4 tabanlı farklı ajan bileşimleri denenmiştir. Ajanlara son kararı verme, karşı görüş üretme, ilgili uzmanlık alanını temsil etme, tartışmayı kolaylaştırma ve bulguları özetleme gibi roller atanmıştır. Her senaryo beş kez tekrarlanmış ve üç farklı çerçevede toplam 240 yanıt değerlendirilmiştir. İlk değerlendirmelerin ve son ayırıcı tanıların doğruluğu incelenmiş; insan yanıtlarıyla karşılaştırmalarda Fisher kesin testi kullanılmıştır. En başarılı düzende ilk iki ayırıcı tanı için doğruluk 61/80, yaklaşık %76 bulunmuştur. İnsan değerlendiricilerle karşılaştırmada odds oranı 3,49 ve P=0,002 bildirilmiştir. Sonuçlar, karşı görüş ve yeniden değerlendirme rollerinin yanıltıcı ilk bilgiler karşısında yararlı olabileceğini göstermektedir. Ancak küçük ve seçilmiş vaka kümesiyle yürütülen bu simülasyon, gerçek hastalarda klinik etkinlik veya genel kullanım güvenilirliği göstermemektedir (Ke vd., 2024).",
+    "source_pdf": "Literatür Taraması/Mitigating Cognitive Biases in Clinical Decision-Making Through Multi-Agent Conversations Using Large Language Models_ Simulation Study.PDF"
+  },
+  {
+    "id": "S07",
+    "author": "Chan et al.",
+    "citation": "Chan vd. (2024)",
+    "year": 2024,
+    "title": "Assessing the Short-Term Efficacy of Digital Cognitive Behavioral Therapy for Insomnia With Different Types of Coaching: Randomized Controlled Comparative Trial",
+    "pmid": "39110971",
+    "doi": "10.2196/51716",
+    "tags": [
+      "uykusuzluk",
+      "dijital terapi",
+      "sohbet botu",
+      "uyku hijyeni"
+    ],
+    "source": "https://doi.org/10.2196/51716",
+    "text": "Chan vd. (2024) çalışmalarında, dijital uykusuzluk için bilişsel davranışçı terapiye sohbet botu ve insan koçluğu eklenmesinin tedavi etkililiği ve katılım üzerindeki katkısını incelemiştir. Uykusuzluk Şiddeti İndeksi puanı 9’un üzerinde olan 129 katılımcıyla beş kollu randomize karşılaştırmalı bir araştırma yürütülmüştür. Kollar; sohbet botuyla birlikte terapist desteği, sohbet botuyla birlikte araştırma asistanı desteği, yalnız sohbet botu koçluğu, koçluksuz dijital terapi ve dijital uyku hijyeni/öz izlem kontrolünden oluşmuştur. Uykusuzluk, duygudurum, yorgunluk, gündüz uykululuğu ve uykuya ilişkin inançlar başlangıçta, tedavi sonrasında ve dört haftalık takipte ölçülmüştür. Video oturumları ve uyku günlüklerinin tamamlanması katılım göstergesi olarak kullanılmıştır. Bazı sonuçlarda dijital terapi kontrol grubundan daha yararlı bulunmuş; ancak sohbet botu veya insan desteği eklenmesi tedavi sonundaki genel etkililiği anlamlı biçimde artırmamıştır. İnsan desteği, takipte yorgunluk ve bazı uyku davranışları bakımından ek yararlar sağlamıştır. Bulgular, sohbet botu eklemenin tek başına üstün sonuç garantilemediğini göstermektedir. Bu çalışma doğrudan bir LLM veya RAG uygulaması olarak değerlendirilmemelidir (Chan vd., 2024).",
+    "source_pdf": "Literatür Taraması/Assessing the Short-Term Efficacy of Digital Cognitive Behavioral Therapy for Insomnia With Different Types of Coaching_ Randomized Controlled Comparative Trial.PDF",
+    "bulgular": {
+      "koc": "129 kişilik randomize çalışmada dijital uykusuzluk terapisine sohbet botu koçluğu veya insan desteği eklemek, tedavi sonundaki genel etkiyi anlamlı ölçüde artırmadı. Burada ölçülen, mevcut terapiye eklenen desteğin katkısıydı."
+    }
+  },
+  {
+    "id": "S08",
+    "author": "De Pasquale et al.",
+    "citation": "De Pasquale vd. (2024)",
+    "year": 2024,
+    "title": "Sleep hygiene: What do we mean? A bibliographic review",
+    "pmid": "38761649",
+    "doi": "10.1016/j.smrv.2024.101930",
+    "tags": [
+      "uyku hijyeni",
+      "uyku alışkanlıkları",
+      "uyku ortamı",
+      "telefon",
+      "ekran",
+      "ışık"
+    ],
+    "source": "https://doi.org/10.1016/j.smrv.2024.101930",
+    "text": "De Pasquale vd. (2024) çalışmalarında, uyku hijyeni kavramının bilimsel araştırmalarda nasıl tanımlandığını ve hangi davranışsal ya da çevresel bileşenlerle ilişkilendirildiğini incelemiştir. Medline, EMBASE, PsycINFO ve CINAHL veri tabanlarında, başlangıçtan 31 Aralık 2021 tarihine kadar başlık veya özetinde uyku hijyeni ifadesi bulunan çalışmalar taranmıştır. Yetişkinlere ilişkin 548 uygun yayın belirlenmiş; bunların 250’sinin gözlemsel, 298’inin müdahale çalışması olduğu bildirilmiştir. Uyku hijyeninin yalnızca çalışmaların %44’ünde açık biçimde tanımlandığı görülmüştür. Tanımlar davranışsal etkenler, çevresel etkenler ve kontrol boyutu çevresinde toplanmıştır. En sık incelenen bileşenler arasında kafein, alkol, egzersiz, uyku zamanlaması, ışık, gündüz uykusu, sigara, gürültü ve sıcaklık yer almıştır. Bileşenlerin ayrıntılı tanımlanması gözlemsel araştırmalarda daha yaygınken müdahale çalışmalarında daha sınırlı kalmıştır. Yazarlar, aynı kavram için farklı içeriklerin kullanılmasının araştırmacılar, klinisyenler ve toplum arasındaki iletişimi güçleştirebileceğini belirtmiştir. Bulgular, bir uyku bilgilendirme sisteminde konu kategorilerinin ve kullanılan önerilerin açık tanımlanmasının önemini ortaya koymaktadır (De Pasquale vd., 2024).",
+    "source_pdf": "Literatür Taraması/Sleep hygiene – What do we mean_ A bibliographic review.pdf",
+    "bulgular": {
+      "ekran": "Yatarken telefon ekranından gelen ışık, uykuya geçişte göz önünde bulundurulabilecek bir etken. İncelenen bazı çalışmalarda yatarken ekran ışığından kaçınmak önerilmiş. Telefonu yatmadan önce bir kenara bırakmayı deneyebilirsin. Bu bulgu tek başına yaşadığın güçlüğün nedenini göstermez.",
+      "hijyen": "Uyku hijyeni, uyku alışkanlıklarını ve uyuduğun ortamın koşullarını kapsar. Örneğin yatış saati, odadaki ışık, sıcaklık ve gürültü bu kapsamda incelenir.",
+      "ortam": "Uykuya dalmakta zorlanıyorsan odandaki ışık, gürültü ve sıcaklığın seni rahatsız edip etmediğine bakabilirsin."
+    }
+  },
+  {
+    "id": "S09",
+    "author": "Mehandru et al.",
+    "citation": "Mehandru vd. (2024)",
+    "year": 2024,
+    "title": "Evaluating large language models as agents in the clinic",
+    "pmid": "38570554",
+    "doi": "10.1038/s41746-024-01083-y",
+    "tags": [
+      "LLM ajanı",
+      "ajan değerlendirmesi",
+      "sağlıkta yapay zeka"
+    ],
+    "source": "https://doi.org/10.1038/s41746-024-01083-y",
+    "text": "Mehandru vd. (2024) çalışmalarında, LLM’lerin yalnızca soru yanıtlayan modeller olarak değil, araç kullanan ve iş akışlarında görev alan ajanlar olarak nasıl değerlendirilebileceğini tartışmıştır. Yayın, yeni bir hasta grubu üzerinde yürütülmüş müdahale deneyi yerine yöntemsel bir perspektif sunmaktadır. Yazarlar, standart tıbbi sınavlarda doğru yanıt verme başarısının bir ajanın gerçek kullanım ortamındaki davranışını bütünüyle açıklamadığını vurgulamıştır. Ajanların kullanıcılarla etkileşimi, hangi araç ve verileri seçtiği, görevleri hangi sırayla yürüttüğü ve hataların sonraki adımlara nasıl yansıdığı değerlendirme kapsamına alınmıştır. Bu amaçla yüksek gerçeklikli klinik simülasyonlardan yararlanan Artificial Intelligence Structured Clinical Examinations, yani AI-SCE yaklaşımı tartışılmıştır. Hasta-hekim etkileşimleri ve sağlık hizmeti süreçlerinin simülasyonu, ajanların davranışını gözlemlemek için örnek ortamlar olarak ele alınmıştır. Çalışma yeni bir doğruluk oranı veya klinik etkililik sonucu sunmamaktadır. Temel katkısı, değerlendirmeyi yalnızca son yanıtın doğruluğundan çıkarıp araç seçimi, süreç yönetimi, kullanıcı etkileşimi ve hata noktalarını da içeren daha geniş bir çerçeveye taşımaktır (Mehandru vd., 2024).",
+    "source_pdf": "Literatür Taraması/Evaluating large language models as agents in the clinic.pdf"
+  },
+  {
+    "id": "S10",
+    "author": "Singhal et al.",
+    "citation": "Singhal vd. (2023)",
+    "year": 2023,
+    "title": "Large language models encode clinical knowledge",
+    "pmid": "37438534",
+    "doi": "10.1038/s41586-023-06291-2",
+    "tags": [
+      "büyük dil modeli",
+      "klinik bilgi",
+      "değerlendirme"
+    ],
+    "source": "https://doi.org/10.1038/s41586-023-06291-2",
+    "text": "Singhal vd. (2023) çalışmalarında, büyük dil modellerinin tıbbi bilgi, kavrama ve akıl yürütme performansını farklı soru türleri üzerinden değerlendirmiştir. Profesyonel tıp, araştırma ve kullanıcı sorularını kapsayan altı mevcut veri kümesi, çevrim içi sağlık sorularından oluşturulan HealthSearchQA ile birleştirilerek MultiMedQA değerlendirme yapısı hazırlanmıştır. PaLM ve talimatlarla uyarlanmış Flan-PaLM modelleri farklı istem stratejileriyle sınanmıştır. Otomatik başarı ölçümlerine ek olarak yanıtların olgusal doğruluğu, kavrama ve akıl yürütme niteliği, olası zararları ve yanlılıkları insan değerlendirmesine alınmıştır. Flan-PaLM, MedQA veri kümesinde %67,6 doğruluğa ulaşmış ve önceki en iyi sonucun üzerinde performans göstermiştir. Buna karşın insan değerlendirmelerinde önemli eksiklikler saptanmıştır. Alan uyumu için geliştirilen instruction prompt tuning yaklaşımıyla Med-PaLM oluşturulmuş; modelin umut verici olmakla birlikte klinisyenlerin gerisinde kaldığı belirtilmiştir. Araştırma, model ölçeği ve uyarlamanın performansı geliştirebildiğini, ancak sınav başarısının tek başına güvenli sağlık iletişimi anlamına gelmediğini göstermektedir. Sağlık asistanlarının çok boyutlu değerlendirilmesi gerektiği vurgulanmıştır (Singhal vd., 2023).",
+    "source_pdf": "Literatür Taraması/Large language models encode clinical knowledge.pdf"
+  },
+  {
+    "id": "S11",
+    "author": "Gardiner et al.",
+    "citation": "Gardiner vd. (2023)",
+    "year": 2023,
+    "title": "The effect of caffeine on subsequent sleep: A systematic review and meta-analysis",
+    "pmid": "36870101",
+    "doi": "10.1016/j.smrv.2023.101764",
+    "tags": [
+      "kafein",
+      "kahve",
+      "uyku kalitesi",
+      "uyku hijyeni"
+    ],
+    "source": "https://doi.org/10.1016/j.smrv.2023.101764",
+    "text": "Gardiner vd. (2023) çalışmalarında, kafein tüketiminin sonraki gece uykusunun süresi, sürekliliği ve yapısı üzerindeki etkilerini sistematik derleme ve meta-analiz yöntemiyle incelemiştir. Analize 24 çalışma alınmış; toplam uyku süresi, uykuya dalma süresi, gece uyandıktan sonra uyanık kalma, uyku verimliliği ve uyku evreleri değerlendirilmiştir. Birleştirilmiş bulgularda kafein tüketimiyle toplam uyku süresinde ortalama 45 dakika azalma, uykuya dalma süresinde 9 dakika ve uyku başladıktan sonraki uyanıklıkta 12 dakika artış bildirilmiştir. Uyku verimliliği %7 azalmış, hafif uyku süresi 6,1 dakika artmış ve derin uyku süresi 11,4 dakika azalmıştır. Araştırma ayrıca tüketilen kafein miktarı ve yatışa kalan sürenin etkisini ele almıştır. Bu nedenle kafein ve uyku ilişkisi yalnızca tüketilip tüketilmediği üzerinden değil, doz ve zamanlama bağlamında değerlendirilmiştir. Sonuçlar, kafein kullanımına ilişkin bilgilendirmede bilimsel dayanak sağlamaktadır. Bununla birlikte meta-analizden elde edilen ortalama etkiler her kişinin kesin yaşayacağı değişim olarak yorumlanmamalı; farklı ürünlerin kafein miktarı ve çalışmalar arasındaki koşul farklılıkları dikkate alınmalıdır (Gardiner vd., 2023).",
+    "source_pdf": "Literatür Taraması/The effect of caffeine on subsequent sleep_ A systematic review and meta-analysis.pdf",
+    "bulgular": {
+      "toplam": "Kafein tüketimiyle toplam uyku süresi ortalama 45 dakika kısaldı.",
+      "dalma": "Uykuya dalma süresi ortalama 9 dakika uzadı.",
+      "gece": "Uyku başladıktan sonra uyanık geçirilen süre ortalama 12 dakika arttı.",
+      "verim": "Uyku verimliliği ortalama %7 azaldı.",
+      "derin": "Derin uyku süresi ortalama 11,4 dakika kısaldı.",
+      "hafif": "Hafif uyku süresi ortalama 6,1 dakika uzadı.",
+      "zaman": "Kafeinin etkisi doza ve yatışa kalan süreye göre değişebilir. Akşam kahvesini daha erken bir saate almayı deneyebilirsin.",
+      "kahve": "Araştırmacılar, toplam uyku süresindeki azalmayı önlemek için 107 mg kafein içeren 250 ml kahveyi yatmadan en az 8,8 saat önce tüketmeyi öneriyor. Bu tahmin belirtilen miktar içindir."
+    }
+  },
+  {
+    "id": "S12",
+    "author": "Chung et al.",
+    "citation": "Chung vd. (2018)",
+    "year": 2018,
+    "title": "Sleep hygiene education as a treatment of insomnia: A systematic review and meta-analysis",
+    "pmid": "29194467",
+    "doi": "10.1093/fampra/cmx122",
+    "tags": [
+      "uyku hijyeni",
+      "uykusuzluk",
+      "uyku eğitimi"
+    ],
+    "source": "https://doi.org/10.1093/fampra/cmx122",
+    "text": "Chung vd. (2018) çalışmalarında, uyku hijyeni eğitiminin kötü uyku ve uykusuzluk üzerindeki etkililiğini değerlendirmiştir. Altı elektronik veri tabanı Mayıs 2017’ye kadar sistematik olarak taranmış; iki araştırmacı yayın seçimi, veri çıkarımı ve Cochrane ölçütleriyle yöntemsel kalite değerlendirmesini bağımsız yürütmüştür. İncelenen 15 araştırmanın 12’sinde uyku hijyeni eğitimi, uykusuzluk için bilişsel davranışçı terapiyle; üçünde ise farkındalık temelli terapiyle karşılaştırılmıştır. Hiçbir çalışmada sahte müdahale veya tedavisiz kontrol grubu bulunmamıştır. Eğitim programlarında uyku bilgisi, madde kullanımı, egzersiz ve yatak odası düzeni sık yer alırken stres yönetimi daha az ele alınmıştır. Eğitim sonrasında küçük ile orta düzeyde iyileşmeler görülmüş; ancak uyku hijyeni eğitimi bilişsel davranışçı terapiden daha az etkili bulunmuştur. Anlamlı sonuçların öznel ölçümlerle sınırlı kalması ve kabul edilebilirlik, uyum, anlama ve maliyet etkililiği verilerinin bulunmaması yorumları sınırlandırmıştır. Çalışma, uyku eğitiminin olanaklarıyla tedavinin etkililiğinin birbirinden ayrılmasını ve basamaklı bakım içindeki rolünün daha güçlü araştırmalarla değerlendirilmesini desteklemektedir (Chung vd., 2018).",
+    "source_pdf": "Literatür Taraması/Sleep hygiene education as a treatment of insomnia_ a systematic review and meta-analysis.pdf",
+    "bulgular": {
+      "terapi": "Uyku hijyeni eğitimi tek başına yeterli olmayabilir. Derlemede küçük ile orta düzeyde iyileşmeler görüldü, ancak eğitim uykusuzluk için bilişsel davranışçı terapiden daha az etkiliydi.",
+      "fark": "Uyku hijyeni eğitimi günlük alışkanlıkları ve uyku ortamını ele alır. Uykusuzluk için bilişsel davranışçı terapi ayrıca uykuya ilişkin düşünceleri ve davranışları değiştirmeye yönelik yapılandırılmış teknikler içerir. Örneğin yatak ile uyku arasındaki bağı güçlendirmeyi hedefler."
+    }
+  },
+  {
+    "id": "S13",
+    "author": "Dietrich et al.",
+    "citation": "Dietrich vd. (2016)",
+    "year": 2016,
+    "title": "Effectiveness of sleep education programs to improve sleep hygiene and/or sleep quality in college students: A systematic review",
+    "pmid": "27755323",
+    "doi": "10.11124/JBISRIR-2016-003088",
+    "tags": [
+      "uyku eğitimi",
+      "üniversite öğrencileri",
+      "uyku kalitesi"
+    ],
+    "source": "https://doi.org/10.11124/JBISRIR-2016-003088",
+    "text": "Dietrich vd. (2016) çalışmalarında, üniversite öğrencilerine yönelik uyku eğitim programlarının uyku hijyeni bilgisi, davranışları ve uyku kalitesi üzerindeki etkisini sistematik olarak değerlendirmiştir. On sekiz yaş ve üzerindeki lisans ve lisansüstü öğrencileri kapsayan randomize ve yarı deneysel araştırmalar taramaya alınmıştır. Elektronik veri tabanları ve gri literatür, 1980 ile Ağustos 2015 arasında yayımlanan İngilizce çalışmalar için incelenmiştir. Yöntemsel kalite değerlendirmesi ve veri çıkarımında Joanna Briggs Institute araçlarından yararlanılmıştır. Ölçütleri karşılayan üç randomize kontrollü çalışma ve bir yarı deneysel çalışma bulunmuştur. Müdahaleler ve araştırma tasarımları arasındaki farklılıklar nedeniyle meta-analiz yapılamamış; sonuçlar anlatı senteziyle sunulmuştur. Bilgi ve davranış sonuçları tutarsız bulunmuş; uyku kalitesini değerlendiren dört çalışmanın yalnızca birinde anlamlı iyileşme bildirilmiştir. Yazarlar, bu öğrenci grubunda uyku eğitiminin etkililiğini kesinleştirmek için kanıtların yetersiz olduğu sonucuna ulaşmıştır. Bu bulgu, eğitimin kesin olarak etkisiz olduğunu değil, mevcut araştırmaların güçlü ve tutarlı bir sonuca ulaşmaya yetmediğini göstermektedir (Dietrich vd., 2016).",
+    "source_pdf": "Literatür Taraması/Effectiveness of sleep education programs to improve sleep hygiene and_or sleep quality in college students_ a systematic review.pdf"
+  },
+  {
+    "id": "S14",
+    "author": "Irish et al.",
+    "citation": "Irish vd. (2015)",
+    "year": 2015,
+    "title": "The role of sleep hygiene in promoting public health: A review of empirical evidence",
+    "pmid": "25454674",
+    "doi": "10.1016/j.smrv.2014.10.001",
+    "tags": [
+      "uyku hijyeni",
+      "halk sağlığı",
+      "kafein",
+      "egzersiz",
+      "stres"
+    ],
+    "source": "https://doi.org/10.1016/j.smrv.2014.10.001",
+    "text": "Irish vd. (2015) çalışmalarında, uyku hijyeni önerilerini klinik tedavinin ötesinde halk sağlığı ve genel toplumda uyku sağlığını geliştirme açısından değerlendirmiştir. Derleme; düzenli egzersiz, stres yönetimi, çevresel gürültü, uyku zamanlaması, kafein, nikotin, alkol ve gündüz uykusuyla ilgili epidemiyolojik ve deneysel kanıtları bir araya getirmiştir. Amaç, yaygın önerilerin bilimsel temelini incelemek, tutarsızlıkları belirlemek ve klinik olmayan topluluklara uygulanabilirliğini tartışmaktır. İncelenen araştırmalar genel olarak tek tek uyku hijyeni bileşenleriyle gece uykusu arasında ilişki bulunduğunu desteklemiştir. Ancak belirli bir davranışın uyku ile ilişkili olmasıyla, o davranışı değiştirmeye yönelik eğitimin uykuyu iyileştirdiğinin gösterilmesi aynı şey değildir. Yazarlar, önerilerin doğrudan etkilerinin genel toplumda yeterince sınanmadığını ve hangi koşullarda uygulanmaları gerektiğinin açıklığa kavuşturulmasına ihtiyaç bulunduğunu belirtmiştir. Çalışma, klinik tedaviye ilişkin bütün kanıtları kapsama iddiası taşımamaktadır. Temel katkısı, kolay erişilebilir uyku sağlığı önerilerinin bilimsel dayanağını sorgulamak ve önerilerin kesinlik düzeyi ile hedef topluluğunun açık belirtilmesi gerektiğini ortaya koymaktır (Irish vd., 2015).",
+    "source_pdf": "Literatür Taraması/The Role of Sleep Hygiene in Promoting Public Health_ A Review of Empirical Evidence.pdf",
+    "bulgular": {
+      "duzen": "Uyku saatlerindeki düzensizlik uyku kalitesiyle ilişkili olabilir. Her gün benzer saatlerde yatıp kalkmayı deneyebilirsin. Bu değişikliğin etkisi kişiden kişiye değişebilir.",
+      "belirti": "Gece uyuyamamanın ve sabah yorgun kalkmanın nedenini yalnızca bu bilgilerle belirlemek mümkün değil. Stres, uyku saatleri ve akşam kafein tüketimi gibi etkenleri gözden geçirebilirsin.",
+      "zorlanma": "Uykuya dalma güçlüğünün tek bir nedeni olmayabilir. Stres, uyku saatleri ve çevredeki gürültü ile uyku arasındaki ilişki araştırılmıştır.",
+      "stres": "Stres, yatarken zihnini meşgul eden düşünceleri ve bedensel gerginliği artırabilir. Bu durum uykuya dalmayı ve uykuyu sürdürmeyi zorlaştırabilir.",
+      "rahatlama": "Yatmadan önce kısa bir gevşeme egzersizi deneyebilir veya dikkatini nazikçe nefesine yöneltebilirsin. Gevşeme ve farkındalık çalışmalarında bazı kişiler daha iyi uyuduklarını bildirmiş. Sonuçlar çoğunlukla kişilerin kendi değerlendirmelerine dayanıyor.",
+      "spor": "Düzenli egzersiz uyku kalitesinde mütevazı bir iyileşme sağlayabilir. Etki kişiye ve antrenmanın özelliklerine göre değişebilir.",
+      "gecspor": "Derlemede geç saatlerde yapılan egzersizin herkesin uykusunu bozduğu gösterilmemiş. Yatmadan hemen önce yoğun ağırlık antrenmanının seni nasıl etkileyeceğini bu bulgulardan kesin olarak çıkaramayız."
+    }
+  },
+  {
+    "id": "S15",
+    "author": "Watson et al.",
+    "citation": "Watson vd. (2015)",
+    "year": 2015,
+    "title": "Recommended Amount of Sleep for a Healthy Adult: A Joint Consensus Statement of the American Academy of Sleep Medicine and Sleep Research Society",
+    "pmid": "26039963",
+    "doi": "10.5665/sleep.4716",
+    "tags": [
+      "yetişkin uykusu",
+      "uyku süresi",
+      "uzlaşı bildirisi"
+    ],
+    "source": "https://doi.org/10.5665/sleep.4716",
+    "text": "Watson vd. (2015) çalışmalarında, sağlıklı yetişkinlerde genel sağlığı desteklemek için gereken uyku süresine ilişkin ortak bir uzman önerisi geliştirmiştir. Amerikan Uyku Tıbbı Akademisi ve Sleep Research Society tarafından hazırlanan yayın, yeni bir hasta grubunda yürütülen deney veya meta-analiz değil, kanıtlar ve uzman değerlendirmesi temelinde oluşturulmuş bir uzlaşı bildirisidir. Önerinin geliştirilmesinde değiştirilmiş RAND Uygunluk Yöntemi kullanılmıştır. Bu yaklaşım, farklı uyku sürelerinin sağlık açısından uygunluğunun yapılandırılmış bir süreçte değerlendirilmesine dayanmaktadır. Bildiri, yetişkin uyku süresine ilişkin ortak bir referans sunmayı ve uyku sağlığının iletişiminde tutarlılığı artırmayı amaçlamaktadır. Yayında uzlaşı önerisi özetlenmiş; yöntemin ayrıntıları, konferans süreci ve öneriyi destekleyen kanıtların daha kapsamlı bir makalede sunulacağı belirtilmiştir. Bu nedenle kısa bildiri, ayrıntılı yöntem ve kanıt tartışmasıyla aynı yayın olarak değerlendirilmemelidir. Çalışmanın literatüre katkısı, bireysel tanı ya da tedavi üretmekten çok, yetişkin uyku sağlığı için ortak bir bilgilendirme çerçevesi sağlamasıdır (Watson vd., 2015).",
+    "source_pdf": "Literatür Taraması/Recommended Amount of Sleep for a Healthy Adult_ A Joint Consensus Statement of the American Academy of Sleep Medicine and Sleep Research Society.PDF",
+    "bulgular": {
+      "sure": "18–60 yaş arası yetişkinlere genel sağlık için düzenli olarak gecede en az 7 saat uyku öneriliyor."
+    }
+  }
+]
