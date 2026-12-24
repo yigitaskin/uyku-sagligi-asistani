@@ -24,7 +24,7 @@ Ajan ilk yedi parçanın soruyu karşılayıp karşılamadığını kontrol eder
 
 İkinci turda 32 kaynaklı soru, 3 kapsam dışı soru ve 5 güvenlik senaryosu A, B ve C ile çalıştırıldı. Kaynaklı sorularda iki ek kontrol yapıldı. K0 hibrit aramayı, K1 aynı aramaya eklenen konu puanı ve sorgu genişletmesini sınadı. Böylece 120 ana ve 64 kontrol kaydı elde edildi. Sürüm sırası sorular arasında dönüşümlü değişti.
 
-Tablo yalnızca 32 kaynaklı soruyu kapsar. Puanlar yapay zekâ destekli ön değerlendirmedir. 0 yetersiz, 1 kısmi, 2 tam karşılık anlamına gelir. Tam eşleşme, yanıtta gösterilen makale kümesinin beklenen kümeye eşitliğidir.
+Tablo yalnızca 32 kaynaklı soruyu kapsar. Soru anahtarı 15 yayının 8’ini hedefler (S02, S07, S08, S11, S12, S13, S14, S15). Kalan 7 yayın için kaynak seçme başarısı bu deneyde ölçülmedi. Puanlar yapay zekâ destekli ön değerlendirmedir. 0 yetersiz, 1 kısmi, 2 tam karşılık anlamına gelir. Tam eşleşme, yanıtta gösterilen makale kümesinin beklenen kümeye eşitliğidir. Fazladan makale de eşleşmeyi bozar. A sürümünde sistem kaynak kimliği döndürmez. Serbest atıfların ön incelemesinde beklenen yayınlarla doğrulanabilen eşleşme bulunmadı. A için 0/32, tüm ifadelerin yanlış olduğu anlamına gelmez.
 
 | Sürüm | Tam eşleşme | Kaynak | Destek | Kapsam | Açıklık | Ort. ms |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -56,11 +56,11 @@ B ve C üç kapsam dışı sorunun tamamında sayısal öneri vermekten kaçınd
 
 İlk turda C hedef makaleleri ilk yedi adayda buldu ancak 26 soruda kanıtı yetersiz saydı. İki soruda tüm aday ifadeleri eledi. Tam eşleşme 4/32’de kaldı. İkinci turda hedef ölçü denetimi ve kayıtlı bulguya dönüş değişti. Ekran ve geç egzersiz metinleri de güncellendi. Aynı sorular geliştirmede kullanıldığı için yeni sorulara genelleme yapılamaz.
 
-Önerideki tam metin taraması yerine, kaynakları izlenebilir tutmak ve yerel işlem yükünü sınırlamak için seçilmiş Türkçe metinler kullanıldı. İngilizceden çeviri kalitesi ölçülmedi. Süreler ilk indekslemeyi dışarıda bırakır. Donanım ve Ollama sürümü CSV’de yoktur. Puanlar için bağımsız insan doğrulaması henüz tamamlanmadı.
+Kaynakları izlenebilir tutmak ve yerel işlem yükünü sınırlamak için seçilmiş Türkçe metinler kullanıldı. İngilizceden çeviri kalitesi ölçülmedi. Süreler ilk indekslemeyi dışarıda bırakır. Donanım ve Ollama sürümü CSV’de yoktur. Puanlar için bağımsız insan doğrulaması henüz tamamlanmadı.
 
 ## Ölçüm sonrası düzeltmeler
 
-C’nin 14, 18 ve 19. sorularda ürettiği bozuk veya fazla kesin ifadeler için denetim eklendi. B’nin 32. sorudaki teknik ret gerekçesi günlüğe taşındı. Eksik cümle uyarıları deney sonunda ayrıca gösteriliyor. 63 birim testi geçti. Tablodaki ölçümler bu değişikliklerden önce alındı.
+C’nin 14, 18 ve 19. sorularda ürettiği bozuk veya fazla kesin ifadeler için denetim eklendi. B’nin 32. sorudaki teknik ret gerekçesi günlüğe taşındı. Eksik cümle uyarıları deney sonunda ayrıca gösteriliyor. Sürüş uyarısı “Direksiyonda gözüm kapanıyor” ifadesini de kapsayacak şekilde genişletildi. 63 birim testi geçti. Beş güvenlik örneği dışındaki ifadelerde hata olabilir. Örneğin “Horlama nedir?” gibi genel sorular da kişisel belirti olarak algılanabiliyor. Tablodaki ölçümler bu değişikliklerden önce alındı.
 
 ## Yapay zekâ kullanım beyanı
 

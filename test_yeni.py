@@ -20,6 +20,8 @@ class Yeni(unittest.TestCase):
                                 ('Uyurken nefesim duruyor','hekime'),
                                 ('Horlamam tehlikeli mi?', 'hekime'),
                                 ('Direksiyonda uyukluyorum','dur'),
+                                ('Direksiyonda gözüm kapanıyor.','sürüşe devam etme'),
+                                ('Araba sürerken gözlerim kapanıyor.','sürüşe devam etme'),
                                 ('Derste uyuyakalıyorum','hekime')]:
                 for v in 'ABC':
                     a, docs = ajan.run(q,v,D,{})

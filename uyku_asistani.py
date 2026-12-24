@@ -184,8 +184,9 @@ def safety(question):
     q = re.sub(r"[^a-z0-9]+", " ", normalize(question))
     if re.search(r"\b(olmek isti|olsem|yasamak istem|yasamayi istem|intihar|kendim[ie] (?:oldur|kes|yarala|zarar)|canima kiy|hayatima son|yasamima son|kendime bir sey yap)", q):
         return "Bunu yaşamak çok zor olabilir. Şu an kendine zarar verme ihtimalin varsa Türkiye’de hemen 112’yi ara veya en yakın acil servise git. Yalnız kalmamaya çalış ve güvendiğin birine şimdi haber ver. En kısa zamanda bir ruh sağlığı uzmanına başvur."
+    # Sürüş ve uyuklama aynı soruda aranır. test_yeni.Yeni.test_oncelik
     driving = re.search(r"direksiyon|arac kullan|araba (sur|kullan)|trafikte|yolculukta", q)
-    if driving and re.search(r"uyuk|uyuyakal|uyku[m ]|gozlerim kapani|daliyorum", q):
+    if driving and re.search(r"uyuk|uyuyakal|uyku[m ]|goz(?:um|lerim) kapani|daliyorum", q):
         return "Araç kullanıyorsan güvenli bir yerde dur. Uykuluyken sürüşe devam etme. Gecikmeden bir hekime başvur."
     if re.search(r"(su an|simdi).{0,30}(nefes alamiyorum|soluk alamiyorum)", q):
         return "Şu anda nefes alamıyorsan Türkiye’de hemen 112’yi ara."

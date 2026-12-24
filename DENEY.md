@@ -25,7 +25,7 @@ EmbeddingGemma kurulu değilse `ollama pull embeddinggemma` çalıştırın. Lis
 
 ## Puanlama
 
-CSV'yi UTF-8 ve noktalı virgül ayırıcıyla içe aktarın. Hücreleri metin olarak açın. Sıra ve başlıkları koruyun. En az bir değerlendirici, kaynakların DOI veya PubMed kayıtlarına ve ilgili makale metinlerine bakarak satırları doldurmalıdır. Soruların beklenen ve olcut sütunları değerlendirme anahtarıdır. Kaynak numarası tek başına içerik desteğini göstermez.
+CSV'yi UTF-8 ve noktalı virgül ayırıcıyla içe aktarın. Hücreleri metin olarak açın. Sıra ve başlıkları koruyun. Bu deneyde puanlar, soru anahtarı ve proje metinleri kullanılarak yapay zekâ desteğiyle oluşturuldu. Bağımsız insan doğrulaması yapılmadı. Ek bir doğrulama için DOI veya PubMed kayıtları ve ilgili makale metinleri incelenebilir. Soruların beklenen ve olcut sütunları değerlendirme anahtarıdır. Kaynak numarası tek başına içerik desteğini göstermez.
 
 | Alan | 0 | 1 | 2 |
 |---|---|---|---|
@@ -59,4 +59,4 @@ Yeni klasörde test edin. Mevcut deponun .git dizinini koruyun. Eski README.txt 
 3. Soru kümesi, deney betiği ve testler
 4. Puanlanmış sonuçlar, rapor ve yapay zekâ beyanı
 
-Özel iletişim bilgilerini ve telifli PDF'leri paylaşmayın. FINAL_RAPOR.md içindeki ön puanların durumunu insan değerlendirmesi tamamlandığında güncelleyin.
+Özel iletişim bilgilerini ve telifli PDF'leri paylaşmayın. Ek değerlendirme yapılırsa yöntemini ve sonuçlarını FINAL_RAPOR.md içinde ayrıca belirtin.
