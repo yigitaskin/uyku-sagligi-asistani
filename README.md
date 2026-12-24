@@ -1,6 +1,15 @@
 # Uyku Sağlığı Asistanı
 
-Python dönem projesi olarak geliştirilen bu yerel web uygulaması, uyku sağlığıyla ilgili Türkçe soruları 15 makalenin özetleri ve seçilmiş bulgularıyla eşleştirir. Yanıtın altında kullanılan çalışmaların DOI ve PubMed bağlantılarını gösterir.
+BST207-209 Proje dersi kapsamında bir dönem projesi olarak geliştirilen bu yerel web uygulaması, uyku sağlığıyla ilgili Türkçe soruları 15 makalenin özetleri ve seçilmiş bulgularıyla eşleştirir. Yanıtın altında kullanılan çalışmaların DOI ve PubMed bağlantılarını gösterir.
+
+[Final raporu ve yapay zekâ beyanı](FINAL_RAPOR.md) · [Ham veriler](deney_verileri/ham) · [Ön puanlar ve gerekçeler](deney_verileri/on_puanlama/inceleme.csv)
+
+Arşivdeki ölçümler son dil ve arayüz düzenlemelerinden önce alınmıştır. Yeni çalıştırma sonuçları proje köküne yazılır. Arşivdeki puanları yeni yanıtlara aktarmayın.
+
+**Yeni deney** için proje klasöründe `python deney.py hepsi` çalıştırın. İlk turun dosyaları gerekmez. İki CSV üretir.
+
+**Deney için [DENEY.md](DENEY.md) dosyasını okuyun.** Web uygulaması B sürümüdür. Her sürümde güvenlik kontrolü aramadan önce çalışır. A yalnızca araştırmada kullanılır. C sürümünde hibrit arama ve ajan denetimi bulunur.
+
 
 ## Windows’ta Visual Studio Code ile çalıştırma
 
@@ -68,7 +77,7 @@ Tarayıcı otomatik açılmazsa aynı bilgisayarda [Uyku Sağlığı Asistanı�
 - **Ollama komutu tanınmıyor.** Kurulum tamamlandıktan sonra VS Code’u kapatıp yeniden açın ve yeni terminalde `ollama --version` komutunu deneyin.
 - **Dosya bulunamadı.** Terminalin `uyku_frontend.py` dosyasının bulunduğu klasörde açıldığını kontrol edin. Windows'ta `dir` ile dosyaları listeleyebilirsiniz.
 - **Ollama bağlantısı kurulamadı.** Ollama'yı başlatıp `ollama list` komutunu tekrar deneyin. Model listede yoksa indirme adımını uygulayın.
-- **Model özeti içerik kontrolünden geçmedi.** Uygulama kayıtlı bulguları gösterir. Ret gerekçesi için ekran mesajına ve terminale bakın.
+- **Model özeti içerik kontrolünden geçmedi.** Uygulama kayıtlı bulguları gösterir. Ayrıntılı ret gerekçesi yalnızca terminalde ve deney izinde bulunur.
 - **8765 bağlantı noktası kullanımda.** Önceden başlattığınız uygulama hâlâ açıksa mevcut sayfayı kullanın veya önceki terminalde Ctrl+C ile durdurup tekrar başlatın.
 
 ## Örnek sorular
@@ -95,7 +104,7 @@ Tarayıcı otomatik açılmazsa aynı bilgisayarda [Uyku Sağlığı Asistanı�
 1. **Soruyu alma.** Kullanıcı **Yanıtı getir** düğmesine bastığında tarayıcı soruyu JSON biçiminde `POST /api/ask` adresine gönderir. Sunucu boş veya 700 karakteri aşan soruları reddeder.
 2. **Kaynak arama (RAG).** `normalize()` metni aramaya hazırlar. `plan()` sorudaki konuları ve istenen ölçümleri belirler. `retrieve()` konu kurallarıyla aday kaynakları seçer. BM25, sorudaki sözcüklerin makale kayıtlarında ne kadar ayırt edici olduğuna ve ne sıklıkta geçtiğine göre adayları sıralar. Genel aramada en fazla üç kaynak seçilir.
 3. **Yanıt hazırlama (LLM).** Model gerektiğinde `generate()`, soruyu ve seçilen metinleri yerel Ollama servisine (`http://127.0.0.1:11434/api/chat`) gönderir. `qwen3.5:4b` soruya göre açıklama yazar, bulguları özetler veya ilgili cümleleri seçer. Sayısal bulgular kayıtlı metinden alınır.
-4. **İçerik kontrolü.** Sohbet botları ve uyku hijyeni eğitimi karşılaştırmalarında `summary_issue()` özetin biçimini ve beklenen temel ifadeleri denetler. Özet reddedilirse model gerekçeyle bir kez daha dener. İkinci özet de reddedilirse uygulama nedeni belirtir ve kayıtlı bulguları gösterir. Bu kontroller bilimsel doğruluğu garanti etmez.
+4. **İçerik kontrolü.** Sohbet botları ve uyku hijyeni eğitimi karşılaştırmalarında `summary_issue()` özetin biçimini ve beklenen temel ifadeleri denetler. Özet reddedilirse model gerekçeyle bir kez daha dener. İkinci özet de reddedilirse uygulama ret gerekçesini günlüğe yazar ve kayıtlı bulguları gösterir. Bu kontroller bilimsel doğruluğu garanti etmez.
 5. **Sonucu gösterme.** Sunucu tarayıcıya yanıt metnini (`answer`), yanıtın nasıl hazırlandığını (`mode`) ve kullanılan kaynakları (`sources`) gönderir. Tarayıcı bu bilgilerle yanıtı ve makale bağlantılarını gösterir.
 
 ### İki örnekle işlem farkı
