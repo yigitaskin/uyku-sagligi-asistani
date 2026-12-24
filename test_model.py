@@ -73,14 +73,17 @@ class ModelTests(unittest.TestCase):
             a,docs = app.answer_question("Uyku sohbet botları işe yarar mı?",app.load_documents(),trace)
             self.assertEqual(api.call_count,2)
             self.assertNotIn(bad,a)
-            self.assertIn("kanıtlanmış",a)
+            self.assertIn("kanıtlanmış",trace["reason"])
+            self.assertNotIn(trace["reason"],a)
             self.assertEqual([d["id"] for d in docs],["S02","S07"])
 
     def test_missing_benefit(self):
         text = "Kontrol grubu bulunmadığı için sohbet botunun katkısı bilinmiyor. Terapiye ek yarar sağladı."
         a,ids,t = self.ask("Sohbet botları uykuya yardımcı olur mu?",{"ozet":text})
         self.assertNotIn(text,a)
-        self.assertIn("kontrolünden",a)
+        self.assertIn("kontrolünden",t["reason"])
+        self.assertNotIn("kontrolünden",a)
+        self.assertEqual(ids, ["S02","S07"])
 
     def test_therapy_retry(self):
         with patch.object(app.urllib.request, "urlopen", side_effect=[response({"ozet":"Uyku hijyeni eğitimi tek başına yeterlidir ve kesin sonuç verir."}),response({"ozet":CBT})]) as api:

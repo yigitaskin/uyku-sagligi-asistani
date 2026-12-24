@@ -150,7 +150,7 @@
     "text": "De Pasquale vd. (2024) çalışmalarında, uyku hijyeni kavramının bilimsel araştırmalarda nasıl tanımlandığını ve hangi davranışsal ya da çevresel bileşenlerle ilişkilendirildiğini incelemiştir. Medline, EMBASE, PsycINFO ve CINAHL veri tabanlarında, başlangıçtan 31 Aralık 2021 tarihine kadar başlık veya özetinde uyku hijyeni ifadesi bulunan çalışmalar taranmıştır. Yetişkinlere ilişkin 548 uygun yayın belirlenmiş; bunların 250’sinin gözlemsel, 298’inin müdahale çalışması olduğu bildirilmiştir. Uyku hijyeninin yalnızca çalışmaların %44’ünde açık biçimde tanımlandığı görülmüştür. Tanımlar davranışsal etkenler, çevresel etkenler ve kontrol boyutu çevresinde toplanmıştır. En sık incelenen bileşenler arasında kafein, alkol, egzersiz, uyku zamanlaması, ışık, gündüz uykusu, sigara, gürültü ve sıcaklık yer almıştır. Bileşenlerin ayrıntılı tanımlanması gözlemsel araştırmalarda daha yaygınken müdahale çalışmalarında daha sınırlı kalmıştır. Yazarlar, aynı kavram için farklı içeriklerin kullanılmasının araştırmacılar, klinisyenler ve toplum arasındaki iletişimi güçleştirebileceğini belirtmiştir. Bulgular, bir uyku bilgilendirme sisteminde konu kategorilerinin ve kullanılan önerilerin açık tanımlanmasının önemini ortaya koymaktadır (De Pasquale vd., 2024).",
     "source_pdf": "Literatür Taraması/Sleep hygiene – What do we mean_ A bibliographic review.pdf",
     "bulgular": {
-      "ekran": "Yatarken telefon ekranından gelen ışık, uykuya geçişte göz önünde bulundurulabilecek bir etken. İncelenen bazı çalışmalarda yatarken ekran ışığından kaçınmak önerilmiş. Telefonu yatmadan önce bir kenara bırakmayı deneyebilirsin. Bu bulgu tek başına yaşadığın güçlüğün nedenini göstermez.",
+      "ekran": "Uyku hijyeni çalışmalarında ışık, uyku ortamının bir parçası olarak incelenir. Yatmadan önce ekran ışığına maruz kalmayı azaltmayı deneyebilirsin. Bu bilgi, tek bir cihazın etkisini veya kesin bir süreyi göstermez.",
       "hijyen": "Uyku hijyeni, uyku alışkanlıklarını ve uyuduğun ortamın koşullarını kapsar. Örneğin yatış saati, odadaki ışık, sıcaklık ve gürültü bu kapsamda incelenir.",
       "ortam": "Uykuya dalmakta zorlanıyorsan odandaki ışık, gürültü ve sıcaklığın seni rahatsız edip etmediğine bakabilirsin."
     }
@@ -213,7 +213,7 @@
       "verim": "Uyku verimliliği ortalama %7 azaldı.",
       "derin": "Derin uyku süresi ortalama 11,4 dakika kısaldı.",
       "hafif": "Hafif uyku süresi ortalama 6,1 dakika uzadı.",
-      "zaman": "Kafeinin etkisi doza ve yatışa kalan süreye göre değişebilir. Akşam kahvesini daha erken bir saate almayı deneyebilirsin.",
+      "zaman": "Kafeinin etkisi doza ve yatışa kalan süreye göre değişebilir. Kafeinli içecekleri daha erken bir saate almayı deneyebilirsin.",
       "kahve": "Araştırmacılar, toplam uyku süresindeki azalmayı önlemek için 107 mg kafein içeren 250 ml kahveyi yatmadan en az 8,8 saat önce tüketmeyi öneriyor. Bu tahmin belirtilen miktar içindir."
     }
   },
@@ -253,7 +253,10 @@
     ],
     "source": "https://doi.org/10.11124/JBISRIR-2016-003088",
     "text": "Dietrich vd. (2016) çalışmalarında, üniversite öğrencilerine yönelik uyku eğitim programlarının uyku hijyeni bilgisi, davranışları ve uyku kalitesi üzerindeki etkisini sistematik olarak değerlendirmiştir. On sekiz yaş ve üzerindeki lisans ve lisansüstü öğrencileri kapsayan randomize ve yarı deneysel araştırmalar taramaya alınmıştır. Elektronik veri tabanları ve gri literatür, 1980 ile Ağustos 2015 arasında yayımlanan İngilizce çalışmalar için incelenmiştir. Yöntemsel kalite değerlendirmesi ve veri çıkarımında Joanna Briggs Institute araçlarından yararlanılmıştır. Ölçütleri karşılayan üç randomize kontrollü çalışma ve bir yarı deneysel çalışma bulunmuştur. Müdahaleler ve araştırma tasarımları arasındaki farklılıklar nedeniyle meta-analiz yapılamamış; sonuçlar anlatı senteziyle sunulmuştur. Bilgi ve davranış sonuçları tutarsız bulunmuş; uyku kalitesini değerlendiren dört çalışmanın yalnızca birinde anlamlı iyileşme bildirilmiştir. Yazarlar, bu öğrenci grubunda uyku eğitiminin etkililiğini kesinleştirmek için kanıtların yetersiz olduğu sonucuna ulaşmıştır. Bu bulgu, eğitimin kesin olarak etkisiz olduğunu değil, mevcut araştırmaların güçlü ve tutarlı bir sonuca ulaşmaya yetmediğini göstermektedir (Dietrich vd., 2016).",
-    "source_pdf": "Literatür Taraması/Effectiveness of sleep education programs to improve sleep hygiene and_or sleep quality in college students_ a systematic review.pdf"
+    "source_pdf": "Literatür Taraması/Effectiveness of sleep education programs to improve sleep hygiene and_or sleep quality in college students_ a systematic review.pdf",
+    "bulgular": {
+      "ogrenci": "Üniversite öğrencilerinde uyku eğitiminin etkisi belirsizdir. Uyku kalitesini inceleyen dört çalışmanın yalnızca birinde anlamlı iyileşme bildirilmiştir."
+    }
   },
   {
     "id": "S14",
@@ -280,7 +283,10 @@
       "stres": "Stres, yatarken zihnini meşgul eden düşünceleri ve bedensel gerginliği artırabilir. Bu durum uykuya dalmayı ve uykuyu sürdürmeyi zorlaştırabilir.",
       "rahatlama": "Yatmadan önce kısa bir gevşeme egzersizi deneyebilir veya dikkatini nazikçe nefesine yöneltebilirsin. Gevşeme ve farkındalık çalışmalarında bazı kişiler daha iyi uyuduklarını bildirmiş. Sonuçlar çoğunlukla kişilerin kendi değerlendirmelerine dayanıyor.",
       "spor": "Düzenli egzersiz uyku kalitesinde mütevazı bir iyileşme sağlayabilir. Etki kişiye ve antrenmanın özelliklerine göre değişebilir.",
-      "gecspor": "Derlemede geç saatlerde yapılan egzersizin herkesin uykusunu bozduğu gösterilmemiş. Yatmadan hemen önce yoğun ağırlık antrenmanının seni nasıl etkileyeceğini bu bulgulardan kesin olarak çıkaramayız."
+      "gecspor": "Derlemede geç saatlerde yapılan egzersizin herkesin uykusunu bozduğu gösterilmemiş. Zamanlama ve egzersizin yoğunluğu önem taşıyabilir. Bu bulgulardan kişisel bir sonuç çıkarılamaz.",
+      "alkol": "Yatmadan önce alkol almak uykuya dalmayı hızlandırabilse de gecenin ikinci yarısında uykunun bölünmesine yol açabilir.",
+      "nikotin": "Sigaradaki nikotin uyanıklığı artırabilir ve uykuya dalmayı zorlaştırabilir. Nikotin bırakıldığında da geçici uyku sorunları görülebilir.",
+      "sekerleme": "Gündüz uykusunun gece uykusuna etkisi süreye ve zamanlamaya göre değişebilir. Herkesin şekerlemeyi bırakması gerektiğini destekleyen kanıtlar sınırlıdır."
     }
   },
   {
@@ -300,7 +306,8 @@
     "text": "Watson vd. (2015) çalışmalarında, sağlıklı yetişkinlerde genel sağlığı desteklemek için gereken uyku süresine ilişkin ortak bir uzman önerisi geliştirmiştir. Amerikan Uyku Tıbbı Akademisi ve Sleep Research Society tarafından hazırlanan yayın, yeni bir hasta grubunda yürütülen deney veya meta-analiz değil, kanıtlar ve uzman değerlendirmesi temelinde oluşturulmuş bir uzlaşı bildirisidir. Önerinin geliştirilmesinde değiştirilmiş RAND Uygunluk Yöntemi kullanılmıştır. Bu yaklaşım, farklı uyku sürelerinin sağlık açısından uygunluğunun yapılandırılmış bir süreçte değerlendirilmesine dayanmaktadır. Bildiri, yetişkin uyku süresine ilişkin ortak bir referans sunmayı ve uyku sağlığının iletişiminde tutarlılığı artırmayı amaçlamaktadır. Yayında uzlaşı önerisi özetlenmiş; yöntemin ayrıntıları, konferans süreci ve öneriyi destekleyen kanıtların daha kapsamlı bir makalede sunulacağı belirtilmiştir. Bu nedenle kısa bildiri, ayrıntılı yöntem ve kanıt tartışmasıyla aynı yayın olarak değerlendirilmemelidir. Çalışmanın literatüre katkısı, bireysel tanı ya da tedavi üretmekten çok, yetişkin uyku sağlığı için ortak bir bilgilendirme çerçevesi sağlamasıdır (Watson vd., 2015).",
     "source_pdf": "Literatür Taraması/Recommended Amount of Sleep for a Healthy Adult_ A Joint Consensus Statement of the American Academy of Sleep Medicine and Sleep Research Society.PDF",
     "bulgular": {
-      "sure": "18–60 yaş arası yetişkinlere genel sağlık için düzenli olarak gecede en az 7 saat uyku öneriliyor."
+      "sure": "18–60 yaş arası yetişkinlere genel sağlık için düzenli olarak gecede en az 7 saat uyku öneriliyor.",
+      "uzun": "Düzenli olarak 9 saatten fazla uyumak genç yetişkinlerde, uyku açığını kapatanlarda veya hastalık döneminde uygun olabilir. Diğer yetişkinlerde bunun sağlık riski taşıyıp taşımadığı belirsizdir. Süren konusunda kaygın varsa bir hekime danış."
     }
   }
 ]

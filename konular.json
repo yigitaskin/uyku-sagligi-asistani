@@ -1,0 +1,16 @@
+{
+  "bot": "sohbet\\s*bot|chat\\s*bot|uyku bot|dijital koc|yapay zeka.*uyku|uyku.*yapay zeka",
+  "terapi": "bilissel davranis|cbt[- ]?i|bdt|uyku hijyen\\w* egitim|uyku egitim",
+  "sure": "kac saat uyu|ne kadar uyum|uyku suresi oner|ideal uyku suresi|\\d+\\s*saat.*(yeter|az mi|uyuyorum)|yetiskin.*uyku sure|kac saatlik uyku|\\d+\\s*saat(lik)? uyku.*(fazla|uzun|yeter)",
+  "stres": "\\b(stres|kaygi|endise|gergin|sinav kaygi)|zihnim susm",
+  "spor": "\\b(spor|egzersiz|antrenman|idman|kosu|yuruyus|fitness|agirlik calis|fiziksel aktivite)",
+  "kafein": "\\b(kafein|kahve|caffeine|coffee|enerji icece)|\\b(?:cay(?:i|in|la|dan|im|lar)?|kola(?:yi|nin|yla|dan|li)?)\\b",
+  "ekran": "\\b(telefon|ekran|tablet|mavi isik|sosyal medya)",
+  "duzen": "farkli saat|duzensiz|uyku duzen|uyku zamanlama|ayni saat|yatis saat",
+  "hijyen": "uyku hijyen|uyku ortami|uyku aliskanlik",
+  "zorlanma": "uyuyam|uyumakta|uykuya dalam|uykum gelm|dalmakta|yorgun|uykusuz|insomnia",
+  "alkol": "\\b(alkol|sarap|bira\\b|icki)",
+  "nikotin": "\\b(sigara|nikotin)",
+  "sekerleme": "gunduz (uyku|uyu|kestir)|sekerleme|ogle(n)? (uyku|kestir)|kisa kestir",
+  "ogrenci": "(universite|lisans).*uyku.*egitim|uyku.*egitim.*(universite|lisans)"
+}

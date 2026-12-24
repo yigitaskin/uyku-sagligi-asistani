@@ -10,7 +10,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import unquote, urlparse
 
-from uyku_asistani import answer_question, load_documents
+from uyku_asistani import answer_question, load_documents, MODEL_NAME
 
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -67,7 +67,7 @@ PAGE = r"""<!doctype html>
   <main>
     <header class="brand">
       <div class="brand-mark" aria-hidden="true">☾</div>
-      <div><p class="eyebrow">Kaynaklı bilgi asistanı · V3.4</p><h1>Uyku Sağlığı Asistanı</h1></div>
+      <div><p class="eyebrow">Kaynaklı bilgi asistanı</p><h1>Uyku Sağlığı Asistanı</h1></div>
     </header>
     <section class="card">
       <p class="intro">Uyku sağlığı sorununu sor. Asistan, 15 makalenin özet ve bulgularında arama yapar ve yanıtını ilgili kaynaklarla birlikte sunar.</p>
@@ -281,7 +281,7 @@ def main() -> None:
 
     address = f"http://{HOST}:{PORT}"
     print(f"Uyku Sağlığı Asistanı hazır: {address}")
-    print(f"15 makale özeti yüklendi. Ollama modeli: qwen3.5:4b")
+    print(f"15 makale özeti yüklendi. Ollama modeli: {MODEL_NAME}")
     print("Sunucuyu durdurmak için VS Code'da terminalde Ctrl+C yap.")
     threading.Timer(1.0, lambda: webbrowser.open(address)).start()
     try:
